@@ -57,6 +57,10 @@ hidden,[hidden]{display:none!important}
 .why td{font-size:13.5px}
 .why ul{margin:4px 0 10px;padding-left:20px;font-size:14px}
 .why li{margin:3px 0}
+.bigline{font-size:19px;font-weight:700;line-height:1.4}
+figure.shot{margin:14px 0}
+.shot img{max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px;display:block;background:#fff}
+.shot figcaption{color:var(--muted);font-size:13px;margin-top:6px}
 .why .callout{background:#f4f7fa;border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin:8px 0 12px;font-size:14px}
 .pipe-panel h2{margin:0 0 4px;font-size:18px}
 .pipe-sub{color:var(--muted);font-size:14px;margin:0 0 16px;max-width:720px}
@@ -108,9 +112,10 @@ html{scroll-padding-top:56px}
 .foot a{color:var(--accent)}
 </style></head><body>
 <header id="top"><h1>Talentuch — US SAP leads packet</h1>
-<p class="sub">17 companies that pass every strict check (US end-user, dated SAP need, named decision maker, scale proof). Click any column heading to sort. Hover or tap the <strong>?</strong> next to a column name to see what that column means and why it makes the company a good lead. Every company and lead row carries a <strong>Validated</strong> badge that lists the criteria it passed. Want to know which company types Talentuch already works with? Open the <strong>Proven clients</strong> tab. Wondering which job titles convert best? Open the <strong>Title conversion</strong> tab. New to SAP? Open the <strong>Plain English</strong> tab.</p></header>
+<p class="sub">17 companies that pass every strict check (US end-user, dated SAP need, named decision maker, scale proof). Click any column heading to sort. Hover or tap the <strong>?</strong> next to a column name to see what that column means and why it makes the company a good lead. Every company and lead row carries a <strong>Validated</strong> badge that lists the criteria it passed. Want to know which company types Talentuch already works with? Open the <strong>Proven clients</strong> tab. Wondering which job titles convert best? Open the <strong>Title conversion</strong> tab. New here? Start with the <strong>ICP summary</strong> tab. New to SAP? Open the <strong>Plain English</strong> tab.</p></header>
 <div class="tabs" role="tablist" aria-label="Packet sections">
 <button class="tab" role="tab" id="tab-companies" aria-controls="panel-companies" aria-selected="true" data-tab="companies">Companies (17)</button>
+<button class="tab" role="tab" id="tab-icp" aria-controls="panel-icp" aria-selected="false" data-tab="icp">ICP summary</button>
 <button class="tab" role="tab" id="tab-leads" aria-controls="panel-leads" aria-selected="false" data-tab="leads">Leads / Contacts (17)</button>
 <button class="tab" role="tab" id="tab-titles" aria-controls="panel-titles" aria-selected="false" data-tab="titles">Title conversion</button>
 <button class="tab" role="tab" id="tab-pipeline" aria-controls="panel-pipeline" aria-selected="false" data-tab="pipeline">Pipeline</button>
@@ -223,6 +228,62 @@ html{scroll-padding-top:56px}
   <td class="num">2025-09-05</td><td><span class="pill">Strict pass</span></td></tr>
 </tbody></table></div>
 <p class="note">Scale and signal links open the public source behind each row, and every one was fetched live on 23 Dec 2026. Independent re-review of this final list: findings applied, no score claimed.</p>
+</section>
+<section class="panel why" id="panel-icp" role="tabpanel" aria-labelledby="tab-icp" hidden>
+<h2>ICP in 1 page: who to sell to, and why</h2>
+<p class="bigline">Bottom line: the best lead is a company that uses SAP (or Microsoft Dynamics) and is hiring those people right now, again and again.</p>
+<p>ICP means ideal client profile: what a perfect customer looks like. Every claim below has a source link. Screenshots are on this page so nobody has to trust a summary.</p>
+
+<h3>The ideal lead picture (5 checks)</h3>
+<table>
+<thead><tr><th>Check</th><th>Good sign</th><th>Evidence</th></tr></thead>
+<tbody>
+<tr><td><strong>1. Uses SAP or Dynamics</strong></td><td>Runs SAP for its own work, or sells SAP/Dynamics setup to other companies (a partner).</td><td>"We place SAP consultants... for implementation partners and end-user companies" (<a href="https://www.talentuch.com/sap" target="_blank" rel="noopener">talentuch.com/sap</a>, screenshot 1)</td></tr>
+<tr><td><strong>2. Change is happening now</strong></td><td>Moving old ECC to S/4HANA, mid project, new go-live, or scaling a new team or country.</td><td>"These searches have urgency" for mid-project gaps (<a href="https://www.talentuch.com/sap" target="_blank" rel="noopener">talentuch.com/sap</a>)</td></tr>
+<tr><td><strong>3. Hires again and again</strong></td><td>Repeat roles, not one hire ever. Starts with one urgent role, then subscription.</td><td>"If recruitment sits on your operations calendar every single quarter... RPO is the model that fits" (<a href="https://www.talentuch.com/it-recruitment/service/rpo" target="_blank" rel="noopener">RPO page</a>)</td></tr>
+<tr><td><strong>4. Named boss owns it</strong></td><td>CIO, Head of ERP, SAP program director, or supplier manager. See the <button type="button" class="goto" data-goto="titles">Title conversion</button> tab.</td><td>All 17 leads here have a named person and title (<button type="button" class="goto" data-goto="leads">Leads tab</button>)</td></tr>
+<tr><td><strong>5. Big enough to pay again</strong></td><td>Repeat hiring paid for by subscription ($1,499/month+) or per-hire fee. Proven partner sizes where stated: 1-10, 11-50, 51-200 staff. End-user floor: <strong>UNVERIFIED</strong>, ask Talentuch.</td><td>Pricing screenshot (screenshot 3). Size bands on the <button type="button" class="goto" data-goto="clients">Proven clients</button> tab</td></tr>
+</tbody>
+</table>
+
+<h3>Why they buy (3 pains, in Talentuch's words)</h3>
+<ul>
+<li><strong>A person quits mid project.</strong> "A FICO consultant leaves mid-implementation, a BASIS administrator moves on... These searches have urgency." Talentuch sells speed from a pre-built database: first screened profiles in 5 to 7 business days.</li>
+<li><strong>The old SAP version is ending.</strong> This packet scores ECC support ending 31 Dec 2027, so companies must move to S/4HANA now. Talentuch: "The global ECC to S/4HANA migration wave is creating specific demand."</li>
+<li><strong>Good people are not applying.</strong> SAP and Dynamics specialists are passive. Talentuch's model is direct outreach, not job ads.</li>
+</ul>
+
+<h3>Evidence and data</h3>
+<table>
+<thead><tr><th>Fact</th><th>Number</th><th>Source</th></tr></thead>
+<tbody>
+<tr><td>Placements for one client (Ciellos)</td><td>120+ on the ERP page, over 145 on cases, 152 joined per Clutch reviewer. Counts conflict, all shown on Proven clients tab.</td><td><a href="https://www.talentuch.com/erp" target="_blank" rel="noopener">talentuch.com/erp</a> · <a href="https://www.talentuch.com/cases" target="_blank" rel="noopener">cases</a> (screenshot 2)</td></tr>
+<tr><td>Proven hiring volume</td><td>40+ clients, 20+ accepted offers/month, 300+ technical interviews/month on their site (self-reported)</td><td><a href="https://www.talentuch.com/about" target="_blank" rel="noopener">talentuch.com/about</a></td></tr>
+<tr><td>Price models</td><td>Pay per hire (contingency) or subscription from $1,499/month</td><td><a href="https://www.talentuch.com/pricing-and-plans" target="_blank" rel="noopener">pricing page</a> (screenshot 3)</td></tr>
+<tr><td>This packet</td><td>17 of 17 pass every strict check (dated SAP need, named owner, size proof). 13 of 17 are utilities: a search skew to fix with Talentuch, not proof utilities convert best.</td><td><button type="button" class="goto" data-goto="companies">Companies tab</button></td></tr>
+</tbody>
+</table>
+
+<h3>Screenshots (live pages, 23 Dec 2026)</h3>
+<figure class="shot">
+<img src="shots/sap-hero-web.jpg" alt="Screenshot of talentuch.com/sap hero: SAP recruitment agency, placing SAP consultants for implementation partners and end-user companies, 10 plus years, 60 plus countries, 4.9 on Clutch" loading="lazy">
+<figcaption><strong>Screenshot 1:</strong> Talentuch SAP page. Partners AND end-user companies are both named client types. 10+ years, 60+ countries, 4.9 on Clutch. Source: <a href="https://www.talentuch.com/sap" target="_blank" rel="noopener">talentuch.com/sap</a></figcaption>
+</figure>
+<figure class="shot">
+<img src="shots/cases-ciellos-web.jpg" alt="Screenshot of Talentuch cases page Ciellos case: Microsoft Gold Partner, Talentuch placed over 145 IT professionals over more than six years of partnership" loading="lazy">
+<figcaption><strong>Screenshot 2:</strong> Ciellos case. A Microsoft partner that hired repeatedly for 6+ years. "Placed over 145 IT professionals" (their ERP page says 120+: both numbers are flagged on the Proven clients tab). Source: <a href="https://www.talentuch.com/cases" target="_blank" rel="noopener">talentuch.com/cases</a></figcaption>
+</figure>
+<figure class="shot">
+<img src="shots/pricing-web.jpg" alt="Screenshot of Talentuch pricing page: Contingency Recruitment pay per hire, Subscription from 1499 dollars per month unlimited hires per vacancy" loading="lazy">
+<figcaption><strong>Screenshot 3:</strong> Pricing page. Per-hire for one urgent role, or subscription from $1,499/month for repeat hiring. This is why repeat volume (check 3) matters. Source: <a href="https://www.talentuch.com/pricing-and-plans" target="_blank" rel="noopener">talentuch.com/pricing-and-plans</a></figcaption>
+</figure>
+
+<h3>What we still need from Talentuch (3 blanks)</h3>
+<ul>
+<li><strong>Partner track or end-user only?</strong> Partners are their proven volume. This list of 17 is end-user only.</li>
+<li><strong>Size floor and fastest-filling modules?</strong> Not published on their site. Their placement history answers both.</li>
+<li><strong>Current client list (names only)?</strong> Needed for the not-already-a-client check before any outreach.</li>
+</ul>
 </section>
 <section class="panel" id="panel-leads" role="tabpanel" aria-labelledby="tab-leads" hidden>
 <p class="helpbar"><span class="help" aria-hidden="true">?</span> Hover or tap any question mark in a column heading for a plain-English definition and why it matters. <button type="button" class="goto" data-goto="glossary">What do the acronyms mean?</button></p>
