@@ -6,7 +6,9 @@
 <style>
 :root{--ink:#17202a;--muted:#5b6b7c;--line:#d9e1e8;--bg:#f4f7fa;--card:#fff;--accent:#0b5cad;--ok:#14632e;--okbg:#e3f2e7;--okline:#bfe3cc;--warn:#8a4b00;--warnbg:#fdf1dc;--warnline:#f0d19a}
 *{box-sizing:border-box}body{margin:0;font:16px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--bg)}
-header{background:var(--card);border-bottom:1px solid var(--line);padding:20px 24px}
+header{background:var(--card);border-bottom:1px solid var(--line)}
+.header-inner{max-width:1200px;margin:0 auto;padding:20px 24px}
+.header-meta-line{margin:6px 0 0;color:var(--muted);font-size:12.5px}
 h1{margin:0 0 4px;font-size:22px}p.sub{margin:0;color:var(--muted)}
 .tabs{display:flex;gap:8px;padding:14px 24px 0;flex-wrap:wrap;max-width:1200px;margin:0 auto;position:sticky;top:0;z-index:40;background:var(--bg)}
 .tab{border:1px solid var(--line);background:var(--card);border-bottom:none;border-radius:10px 10px 0 0;padding:10px 18px;font-weight:600;cursor:pointer;font-size:15px}
@@ -140,13 +142,6 @@ html{scroll-padding-top:56px}
 .tab{display:inline-flex;align-items:center;gap:7px}
 .tab-ico-svg{flex:none;color:var(--muted)}
 .tab[aria-selected=true] .tab-ico-svg{color:#9fc3e8}
-.quick-links{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
-.quick-links button{border:1px solid var(--line);background:#eef3f8;color:var(--accent);border-radius:999px;padding:5px 12px;font-size:13px;font-weight:600;cursor:pointer}
-.quick-links button:hover{background:#e2ecf5}
-.quick-links .goto{text-decoration:none}
-.header-meta{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
-.meta-chip{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:#f8fafc;color:var(--muted);border-radius:999px;padding:2px 10px;font-size:12px;font-weight:600}
-.meta-chip.warn{background:var(--warnbg);color:var(--warn);border-color:var(--warnline)}
 tbody tr:nth-child(even){background:#f8fafc}
 tbody tr:hover{background:#eef3f8}
 .sort-arrow{margin-left:5px;font-size:11px;color:#8aa0b5;font-weight:700}
@@ -179,18 +174,9 @@ input[type=search]{background-image:url("data:image/svg+xml,%3Csvg xmlns='http:/
 }
 </style></head><body>
 <a class="skip-link" href="#panel-companies">Skip to packet content</a>
-<header id="top"><h1>Talentuch — US SAP leads packet</h1>
-<p class="sub"><strong>Bottom line:</strong> 17 companies that pass every strict check (US end-user, dated SAP need, named decision maker, scale proof). Click a column heading to sort. Hover or tap <strong>?</strong> for what a column means. Every row carries a <strong>Validated</strong> badge listing the criteria it passed.</p>
-<div class="quick-links" aria-label="Start here">
-<button type="button" class="goto" data-goto="icp">New here? Start with the ICP summary →</button>
-<button type="button" class="goto" data-goto="clients">Which company types already work? →</button>
-<button type="button" class="goto" data-goto="titles">Which titles convert best? →</button>
-<button type="button" class="goto" data-goto="glossary">New to SAP? Plain English →</button>
-</div>
-<div class="header-meta">
-<span class="meta-chip">Built 23 Dec 2026</span>
-<span class="meta-chip">✓ Links checked 23 Dec 2026</span>
-<span class="meta-chip warn">◔ C4 and C7 checks happen before outreach</span>
+<header id="top"><div class="header-inner"><h1>Talentuch — US SAP leads packet</h1>
+<p class="sub">17 US companies that pass every strict check (dated SAP need, named owner, scale proof).</p>
+<p class="header-meta-line">Built 23 Dec 2026 · Links checked 23 Dec 2026 · C4 and C7 checks happen before outreach</p>
 </div></header>
 <div class="tabs" role="tablist" aria-label="Packet sections">
 <button class="tab" role="tab" id="tab-companies" aria-controls="panel-companies" aria-selected="true" data-tab="companies"><svg class="tab-ico-svg" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="1"/><path d="M9 21v-4h6v4"/><path d="M8 7h2M8 11h2M14 7h2M14 11h2"/></svg>Companies (17)</button>
